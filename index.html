@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lode Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="main-menu" class="screen">
+  <h1>LODE RUNNER</h1>
+  <button id="start-btn" class="btn btn-large btn-primary">НАЧАТЬ ИГРУ</button>
+</div>
+
+<div id="game-container" class="hidden">
+  <div id="hud">
+    <div class="hud-item">
+      <span class="hud-label">Уровень:</span>
+      <span class="hud-value" id="level">1</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Золото:</span>
+      <span class="hud-value" id="gold">0</span>
+      <span class="hud-label">/</span>
+      <span class="hud-value" id="total-gold">0</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Жизни:</span>
+      <span class="hud-value" id="lives">3</span>
+    </div>
+  </div>
+
+  <canvas id="game-canvas" width="800" height="600"></canvas>
+
+  <div id="controls">
+    <p>Управление: ← → для движения, ↑ для подъема по лестнице, ↓ для спуска, пробел для создания отверстия</p>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

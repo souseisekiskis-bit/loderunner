@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#game-container {
+    background: #0f3460;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+#hud {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid #ffcc00;
+}
+
+.hud-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.hud-label {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.hud-value {
+    color: #ffcc00;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#game-canvas {
+    display: block;
+    border: 3px solid #ffcc00;
+    border-radius: 10px;
+    background: #000;
+    margin: 0 auto 20px;
+}
+
+#controls {
+    color: #ccc;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    font-size: 18px;
+}
+
+.btn-primary {
+    background: #ffcc00;
+    color: #000;
+}
+
+.btn-primary:hover {
+    background: #ffaa00;
+    transform: translateY(-2px);
+}
+
+.screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(15, 52, 96, 0.95);
+    z-index: 20;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#main-menu h1 {
+    font-size: 48px;
+    color: #ffcc00;
+    margin-bottom: 30px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
+#texture-info {
+    margin-top: 30px;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 600px;
+    text-align: left;
+}
+
+#texture-info ul {
+    margin: 10px 0 10px 20px;
+}
+
+#texture-info li {
+    margin: 5px 0;
+    color: #ffcc00;
+}
